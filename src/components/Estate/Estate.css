@@ -1,0 +1,21 @@
+.estate {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.estate-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.estate h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.estate p {
+  color: #666;
+  line-height: 1.6;
+}
